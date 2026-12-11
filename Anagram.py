@@ -6,5 +6,6 @@ class Solution:
         
         l1.sort()
         l2.sort()
+
         
         return l1 == l2

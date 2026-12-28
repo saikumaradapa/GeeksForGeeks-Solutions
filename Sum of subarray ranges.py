@@ -60,4 +60,5 @@ class Solution:
 
             return total
 
+        
         return sum_of_maximums() - sum_of_minimums()
